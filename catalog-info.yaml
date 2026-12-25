@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: demo-app
+  description: Demo Node.js app deployed with Argo CD
+  annotations:
+    github.com/project-slug: sidhdhakal/demo-app
+spec:
+  type: service
+  lifecycle: experimental
+  owner: guests
