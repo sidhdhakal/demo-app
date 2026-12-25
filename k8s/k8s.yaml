@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: demo-app
-          image: ghcr.io/sidhdhakal/demo-app:68ceff09c6f661ec87ddd54251e656c9d5ccf2e9
+          image: ghcr.io/sidhdhakal/demo-app:7fbff830dde75ce3937899e904d4befd1b1bd526
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 3001
